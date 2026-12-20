@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0F1014">
+<meta name="robots" content="noindex, nofollow">
+<title>Make this site yours · Summit Plastic Surgery &amp; Dermatology</title>
+<meta name="description" content="Make this website preview yours. Edit Haus.">
+<style>
+@font-face{font-family:"Playfair Display";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/playfair-500.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/playfair-500i.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/montserrat-400.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/montserrat-500.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/montserrat-600.woff2) format("woff2")}
+
+:root{--r:18px;--btn-r:999px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans),system-ui,sans-serif;font-size:16px;line-height:1.65;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.stat b,.big-phone,.price b{font-family:var(--serif),Georgia,serif;font-weight:var(--serif-w,500);line-height:1.08;letter-spacing:var(--serif-ls,-.01em);font-variant-numeric:lining-nums}
+a{color:inherit}
+img{max-width:100%}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:var(--btn-r);background:var(--brand);color:var(--on-brand,#fff);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--brand);transition:background .2s,transform .2s;text-align:center;line-height:1.25}
+.btn:hover{background:var(--brand-d);border-color:var(--brand-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:var(--on-brand,#fff)}
+header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-family:var(--serif),serif;font-size:19px;line-height:1.1;text-decoration:none;color:var(--ink)}
+.brand small{display:block;font-family:var(--sans),sans-serif;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav.links{display:none;gap:28px;font-size:14px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--brand)}
+.nav .short{display:inline}.nav .long{display:none}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.hero{padding:44px 0 64px;position:relative;overflow:hidden;background:var(--hero-bg,transparent)}
+.hero::before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--glow) 0,transparent 68%)}
+.hero-grid{display:grid;gap:36px;position:relative}
+.hero h1{font-size:clamp(40px,8.6vw,76px);margin:14px 0 18px}
+.hero h1 em{color:var(--brand);font-style:italic}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.creds{margin-top:22px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.portrait{position:relative;justify-self:center;width:min(300px,76vw)}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:var(--pr);border:1px solid var(--accent);opacity:.6}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--pr);aspect-ratio:4/5;object-fit:cover;object-position:var(--pp,50% 20%);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.portrait figcaption{position:relative;margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
+.hero.dark{--muted:var(--dark-muted);color:#fff}
+.hero.dark h1 em{color:var(--accent)}
+.hero.dark .btn{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#111)}
+.hero.dark .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.hero.dark .btn.ghost:hover{background:#fff;color:#111}
+.hero.dark .eyebrow{color:var(--accent)}
+.strip{background:var(--strip-bg);color:var(--strip-ink)}
+.strip-grid{display:grid;gap:0}
+.stat{padding:26px 4px;border-bottom:1px solid rgba(255,255,255,.14)}
+.stat:last-child{border-bottom:0}
+.stat b{display:block;font-size:44px;line-height:1;color:#fff}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--strip-muted);max-width:26em}
+section{padding:72px 0}
+.sec-head{max-width:40em;margin-bottom:36px}
+.sec-head h2{font-size:clamp(34px,6vw,52px);margin:10px 0 14px}
+.sec-head p{color:var(--muted)}
+.two{display:grid;gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card h3{font-size:28px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px}
+.card blockquote{margin-top:14px;padding-left:16px;border-left:2px solid var(--accent);font-size:15px;color:var(--ink);font-style:italic}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px;color:var(--ink)}
+.card li{padding-left:22px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:var(--accent)}
+.services{background:var(--paper);border-block:1px solid var(--line)}
+.svc-list{display:grid;gap:0;grid-template-columns:1fr}
+.svc-list li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;font-size:16px}
+.svc-list li i{font-style:normal;font-family:var(--serif),serif;color:var(--accent);font-size:18px;min-width:26px}
+.photo-band{padding:0}
+.photo-band figure{position:relative}
+.photo-band img{display:block;width:100%;height:clamp(240px,42vw,520px);object-fit:cover;object-position:var(--band-pos,50% 40%)}
+.photo-band figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 0 22px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:15px}
+.photo-band figcaption b{display:block;font-family:var(--serif),serif;font-weight:var(--serif-w,500);font-size:clamp(24px,4vw,36px);line-height:1.15}
+.feature{display:grid;gap:30px;align-items:center}
+.feature img{width:100%;max-width:360px;justify-self:center;border-radius:var(--r);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.about-grid{display:grid;gap:36px}
+.about p{color:var(--muted);margin-bottom:16px}
+.about p.big{font-family:var(--serif),serif;font-size:clamp(25px,4.2vw,33px);line-height:1.25;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--brand)}
+.timeline{display:grid;gap:0}
+.timeline div{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.timeline b{display:block;font-weight:600;color:var(--ink)}
+.timeline span{color:var(--muted)}
+.mini{display:flex;gap:16px;align-items:center;margin-top:22px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.mini img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.mini p{margin:0;font-size:14px}
+.visit{background:var(--strip-bg);color:var(--strip-ink)}
+.visit .eyebrow{color:var(--accent-on-dark)}
+.visit h2{color:#fff}
+.visit-grid{display:grid;gap:30px}
+.visit p,.visit li{color:var(--strip-muted)}
+.big-phone{display:block;font-size:clamp(40px,9vw,64px);color:#fff;text-decoration:none;line-height:1.1;margin:6px 0 18px}
+.info{display:grid;gap:18px}
+.info div{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;color:var(--strip-muted)}
+.info small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-on-dark);margin-bottom:4px}
+.info a{color:#fff;text-underline-offset:3px;overflow-wrap:anywhere}
+.visit .btn{background:#fff;color:var(--strip-bg);border-color:#fff}
+.visit .btn:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
+.claim-cta{background:var(--bg);border-top:1px solid var(--line);text-align:center;padding:72px 0}
+.claim-cta h2{font-size:clamp(32px,5.5vw,48px);margin:10px 0 12px}
+.claim-cta p{color:var(--muted);max-width:34em;margin:0 auto 26px}
+footer{padding:30px 0 90px;font-size:13px;color:var(--muted)}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.sticky-call{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;box-shadow:0 12px 30px -10px rgba(0,0,0,.55)}
+@media(min-width:760px){
+ .nav .short{display:none}.nav .long{display:inline}.brand{font-size:22px}.brand small{font-size:10px;letter-spacing:.16em}
+ body{font-size:17px}
+ nav.links{display:flex}
+ .hero{padding:80px 0 96px}
+ .hero-grid{grid-template-columns:1.25fr .75fr;align-items:center;gap:60px}
+ .strip-grid{grid-template-columns:repeat(3,1fr);gap:40px}
+ .stat{border-bottom:0;border-right:1px solid rgba(255,255,255,.14);padding:38px 28px 38px 0}
+ .stat:last-child{border-right:0}
+ .two{grid-template-columns:1fr 1fr}
+ .svc-list{grid-template-columns:1fr 1fr;column-gap:56px}
+ .feature{grid-template-columns:.8fr 1.2fr;gap:60px}
+ .about-grid{grid-template-columns:1.1fr .9fr;gap:70px}
+ .visit-grid{grid-template-columns:1fr 1fr;gap:70px}
+ section{padding:100px 0}
+ .sticky-call{display:none}
+ footer{padding-bottom:34px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none;user-drag:none}
+.expired{display:none;min-height:100vh;place-items:center;text-align:center;padding:40px 20px}
+.expired h1{font-size:clamp(34px,6vw,54px);margin-bottom:14px}
+.expired p{color:var(--muted)}
+html.is-expired body>*{display:none!important}
+html.is-expired body>.expired{display:grid!important}
+html.is-expired body{-webkit-user-select:auto;user-select:auto}
+.eh-tag{position:fixed;left:12px;bottom:12px;z-index:40;font-family:var(--sans),sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:999px;padding:5px 11px;pointer-events:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
+@media(max-width:759px){.eh-tag{left:10px;bottom:76px}}
+.eh-tag.claim-tag{bottom:12px}
+html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
+.eh-tag a{color:var(--brand);text-underline-offset:2px;pointer-events:auto}
+.eh-pop{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(15,15,20,.52);backdrop-filter:blur(3px)}
+.eh-pop.open{display:flex}
+.eh-card{position:relative;width:min(440px,100%);background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:38px 28px 30px;text-align:center;box-shadow:0 30px 70px -20px rgba(0,0,0,.45);color:var(--ink)}
+.eh-card .eyebrow{display:block;margin-bottom:10px}
+.eh-card h2{font-size:clamp(30px,6vw,38px);margin-bottom:12px}
+.eh-card p{color:var(--muted);font-size:15px;margin-bottom:22px}
+.eh-card .btn{width:100%;margin-top:10px}
+.eh-x{position:absolute;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
+.eh-x:hover{background:var(--line);color:var(--ink)}
+.eh-card .eh-secondary,.eh-card .eh-meet{display:inline-block;margin-top:16px;font-size:14px;color:var(--brand);text-underline-offset:3px}
+.eh-dot{color:var(--muted);font-size:14px}
+
+:root{--serif:"Playfair Display";--sans:"Montserrat";--bg:#0F1014;--paper:#17181E;--ink:#F4F0E8;--muted:#A8A196;--brand:#C8A76E;--brand-d:#9E7E47;--accent:#D8BA82;--line:#2A2B33;--strip-bg:#14151A;--strip-ink:#F4F0E8;--strip-muted:#A8A196;--accent-on-dark:#D8BA82;--glow:#1D1E26;--header-bg:rgba(15,16,20,.95);--pr:14px;--r:14px}
+
+
+.claim-hero{padding:64px 0 36px;text-align:center}
+.claim-hero h1{font-size:clamp(40px,7vw,64px);margin:12px auto 18px}
+.claim-hero p{color:var(--muted);max-width:36em;margin:0 auto 10px;font-size:18px}
+.claim-wrap{width:min(760px,100% - 40px);margin-inline:auto}
+.incl{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;margin:18px 0}
+.incl h2{font-size:30px;margin-bottom:16px}
+.incl ul{list-style:none;display:grid;gap:11px}
+.incl li{padding-left:28px;position:relative}
+.incl li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-left:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(-45deg)}
+.price{background:var(--strip-bg);color:var(--strip-ink);border-radius:var(--r);padding:34px 28px;text-align:center;margin:18px 0}
+.price small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-on-dark)}
+.price b{display:block;font-size:64px;line-height:1.05;color:#fff;margin:6px 0 4px}
+.price p{color:var(--strip-muted)}
+.price .deposit{color:#fff;font-size:17px;margin-top:6px}
+.price .btn{width:100%;max-width:380px}
+.price .btn.eh-book{margin-top:22px;background:#fff;color:var(--strip-bg);border-color:#fff}
+.price .btn.eh-book:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
+.price .btn.secondary-deposit{margin-top:12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.55);min-height:44px;font-size:14px;padding:0 22px}
+.price .btn.secondary-deposit:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.price .soon{display:none;margin-top:8px;font-size:14px;color:var(--accent-on-dark)}
+.price.pending .soon{display:block}
+.care{border:1px dashed var(--accent);border-radius:var(--r);padding:22px 26px;margin:18px 0;color:var(--muted)}
+.care b{color:var(--ink);font-weight:600}
+.after{text-align:center;color:var(--muted);margin:26px 0 10px}
+.q{text-align:center;margin:10px 0}
+.q:last-child{margin-bottom:70px}
+.q a{color:var(--brand);text-underline-offset:3px}
+
+/* Dark obsidian surgical-editorial overrides */
+body{background:var(--bg);color:var(--ink)}
+header{background:var(--header-bg);border-bottom-color:var(--line)}
+.brand{color:var(--ink)}
+.brand small{color:var(--muted)}
+.links a{color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.btn{background:var(--brand);color:#111216!important;font-weight:600;border-color:var(--brand)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#111216!important}
+.btn.ghost{background:transparent!important;color:var(--ink)!important;border:1px solid rgba(244,240,232,.3)!important}
+.btn.ghost:hover{border-color:var(--accent)!important;color:var(--accent)!important;background:rgba(216,186,130,.08)!important}
+.eyebrow{color:var(--accent)}
+.hero h1 em{color:var(--accent)}
+.portrait{border-color:var(--line);background:var(--paper)}
+.portrait figcaption{background:var(--paper);color:var(--muted);border-top:1px solid var(--line)}
+.card,.box,.price,.member,.svc li,.loc-card{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.strip{background:var(--strip-bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eh-tag{background:rgba(23,24,30,.94)!important;color:var(--ink)!important;border:1px solid var(--line)!important}
+.eh-tag a{color:var(--accent)!important}
+.eh-pop-card{background:#17181E!important;color:#F4F0E8!important;border:1px solid #2C2E38!important}
+.eh-pop-card h3{color:#F4F0E8!important}
+.eh-pop-card p{color:#B8B1A6!important}
+.eh-pop-close{color:#B8B1A6!important}
+.claim-hero{background:var(--bg)}
+.price-num{color:var(--ink)}
+.svc-grid li,.pills li{background:var(--paper);border-color:var(--line);color:var(--ink)}
+footer{background:#0B0C0F;border-top-color:var(--line)}
+
+.brand-logo{display:block;height:44px;width:auto}
+</style>
+</head>
+<body>
+<div class="eh-tag claim-tag"><span>Preview by Edit Haus</span> · <a href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a></div>
+<div class="expired"><div><h1>This preview has expired.</h1><p>Contact Edit Haus to bring it back.</p></div></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand logo-brand" href="../"><img class="brand-logo" src="../img/summit-logo.png" alt="Summit Plastic Surgery &amp; Dermatology"></a>
+  <a class="btn" href="../">See the preview</a>
+ </div>
+</header>
+<main>
+ <div class="claim-hero">
+  <div class="claim-wrap">
+   <span class="eyebrow">For Summit Plastic Surgery &amp; Dermatology</span>
+   <h1>Make this site yours.</h1>
+   <p>Thank you for taking a look. If you love the preview, we can turn it into your full new website.</p>
+  </div>
+ </div>
+ <div class="claim-wrap">
+  <div class="incl">
+   <h2>What's included</h2>
+   <ul>
+    <li>Every page: home, plastic surgery, Mohs surgery, medical &amp; cosmetic dermatology, all 4 doctors and PA/NP team, before &amp; after gallery, patient portal links, and all 3 NC offices</li>
+    <li>Mobile-ready, so it looks great on phones</li>
+    <li>A booking button that makes it easy for patients to reach you</li>
+    <li>Your photos, your results and your branding</li>
+    <li>Basic SEO, so people can find you on Google</li>
+    <li>Launch on your own domain</li>
+    <li>2 rounds of edits</li>
+   </ul>
+  </div>
+  <div class="price" id="price">
+   <small>Full website · one-time</small>
+   <b>$4,500</b>
+   <p class="deposit">50% ($2,250) to start. The rest when your site launches.</p>
+   <a class="btn eh-book" href="mailto:edithausagency@gmail.com?subject=Book%20a%20call%20about%20my%20new%20website&body=Hi%20Caty%20and%20Hannah%2C%20I%27d%20love%20to%20chat.%20Good%20times%20for%20me%20are%3A%20">Book a complimentary 15-minute call</a>
+   <a class="btn secondary-deposit" id="deposit-btn" href="#">Pay deposit to get started</a>
+   <p class="soon">Online payment is coming soon. Email us and we'll send you a secure payment link.</p>
+  </div>
+  <div class="care"><b>Optional care plan: $250 a month.</b> Hosting, updates and small edits, so your site stays fresh.</div>
+  <p class="after">After your deposit, we'll send a short form for your photos and details. Your new site is live in about 2 weeks.</p>
+  <p class="q"><a href="mailto:edithausagency@gmail.com?subject=Questions%20about%20my%20website%20preview">Have questions? We're happy to chat.</a></p>
+  <p class="q"><a href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a></p>
+ </div>
+</main>
+<footer>
+ <div class="wrap"><div class="row"><span>Edit Haus</span><span class="note">Preview concept by Edit Haus</span></div></div>
+</footer>
+<script>
+// ===== BOOKING LINK FOR "Book a complimentary 15-minute call": swap the mailto for a Calendly link later =====
+const BOOKING_URL = "mailto:edithausagency@gmail.com?subject=Book%20a%20call%20about%20my%20new%20website&body=Hi%20Caty%20and%20Hannah%2C%20I%27d%20love%20to%20chat.%20Good%20times%20for%20me%20are%3A%20";
+document.querySelectorAll(".eh-book").forEach(function(a){ a.href = BOOKING_URL; });
+// ==========================================================================================================
+// ===== STRIPE DEPOSIT LINK: paste the Stripe payment link between the quotes below =====
+const STRIPE_DEPOSIT_URL = "https://buy.stripe.com/4gM14m0NkemDf28gXH3F60j";
+// ======================================================================================
+(function(){
+  var btn = document.getElementById("deposit-btn");
+  if (/^https:\/\//.test(STRIPE_DEPOSIT_URL)) { btn.href = STRIPE_DEPOSIT_URL; }
+  else {
+    document.getElementById("price").classList.add("pending");
+    btn.href = "mailto:edithausagency@gmail.com?subject=I%27d%20like%20to%20get%20started%20on%20my%20new%20website";
+  }
+})();
+</script>
+<script>
+(function(){
+  var EXPIRES_AT = new Date("2027-01-01T00:00:00-05:00"); // end of Dec 31, 2026, North Carolina (Eastern) time
+  if (new Date() >= EXPIRES_AT) { document.documentElement.classList.add("is-expired"); return; }
+  document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+  document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+  document.addEventListener("copy", function(e){ e.preventDefault(); });
+  if (!/^(localhost|127\.)/.test(location.hostname)) {
+    try { fetch("https://abacus.jasoncameron.dev/hit/edithaus-summit/claim", {mode:"cors", keepalive:true}).catch(function(){}); } catch(e){}
+  }
+})();
+</script>
+</body>
+</html>

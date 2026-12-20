@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0F1014">
+<meta name="robots" content="noindex, nofollow">
+<title>Summit Plastic Surgery &amp; Dermatology · Wilmington, Hampstead &amp; Supply, NC</title>
+<meta name="description" content="Summit Plastic Surgery &amp; Dermatology in Wilmington, Hampstead, and Supply, NC. Led by double board-certified plastic surgeon Dr. Edward Ricciardelli alongside Mohs and dermatology specialists.">
+<meta property="og:title" content="Summit Plastic Surgery &amp; Dermatology · Wilmington, Hampstead &amp; Supply, NC">
+<meta property="og:description" content="Summit Plastic Surgery &amp; Dermatology in Wilmington, Hampstead, and Supply, NC. Led by double board-certified plastic surgeon Dr. Edward Ricciardelli alongside Mohs and dermatology specialists.">
+<style>
+@font-face{font-family:"Playfair Display";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/playfair-500.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/playfair-500i.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/montserrat-400.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/montserrat-500.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/montserrat-600.woff2) format("woff2")}
+
+:root{--r:18px;--btn-r:999px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans),system-ui,sans-serif;font-size:16px;line-height:1.65;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.stat b,.big-phone,.price b{font-family:var(--serif),Georgia,serif;font-weight:var(--serif-w,500);line-height:1.08;letter-spacing:var(--serif-ls,-.01em);font-variant-numeric:lining-nums}
+a{color:inherit}
+img{max-width:100%}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:var(--btn-r);background:var(--brand);color:var(--on-brand,#fff);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--brand);transition:background .2s,transform .2s;text-align:center;line-height:1.25}
+.btn:hover{background:var(--brand-d);border-color:var(--brand-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:var(--on-brand,#fff)}
+header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-family:var(--serif),serif;font-size:19px;line-height:1.1;text-decoration:none;color:var(--ink)}
+.brand small{display:block;font-family:var(--sans),sans-serif;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav.links{display:none;gap:28px;font-size:14px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--brand)}
+.nav .short{display:inline}.nav .long{display:none}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.hero{padding:44px 0 64px;position:relative;overflow:hidden;background:var(--hero-bg,transparent)}
+.hero::before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--glow) 0,transparent 68%)}
+.hero-grid{display:grid;gap:36px;position:relative}
+.hero h1{font-size:clamp(40px,8.6vw,76px);margin:14px 0 18px}
+.hero h1 em{color:var(--brand);font-style:italic}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.creds{margin-top:22px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.portrait{position:relative;justify-self:center;width:min(300px,76vw)}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:var(--pr);border:1px solid var(--accent);opacity:.6}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--pr);aspect-ratio:4/5;object-fit:cover;object-position:var(--pp,50% 20%);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.portrait figcaption{position:relative;margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
+.hero.dark{--muted:var(--dark-muted);color:#fff}
+.hero.dark h1 em{color:var(--accent)}
+.hero.dark .btn{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#111)}
+.hero.dark .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.hero.dark .btn.ghost:hover{background:#fff;color:#111}
+.hero.dark .eyebrow{color:var(--accent)}
+.strip{background:var(--strip-bg);color:var(--strip-ink)}
+.strip-grid{display:grid;gap:0}
+.stat{padding:26px 4px;border-bottom:1px solid rgba(255,255,255,.14)}
+.stat:last-child{border-bottom:0}
+.stat b{display:block;font-size:44px;line-height:1;color:#fff}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--strip-muted);max-width:26em}
+section{padding:72px 0}
+.sec-head{max-width:40em;margin-bottom:36px}
+.sec-head h2{font-size:clamp(34px,6vw,52px);margin:10px 0 14px}
+.sec-head p{color:var(--muted)}
+.two{display:grid;gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card h3{font-size:28px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px}
+.card blockquote{margin-top:14px;padding-left:16px;border-left:2px solid var(--accent);font-size:15px;color:var(--ink);font-style:italic}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px;color:var(--ink)}
+.card li{padding-left:22px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:var(--accent)}
+.services{background:var(--paper);border-block:1px solid var(--line)}
+.svc-list{display:grid;gap:0;grid-template-columns:1fr}
+.svc-list li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;font-size:16px}
+.svc-list li i{font-style:normal;font-family:var(--serif),serif;color:var(--accent);font-size:18px;min-width:26px}
+.photo-band{padding:0}
+.photo-band figure{position:relative}
+.photo-band img{display:block;width:100%;height:clamp(240px,42vw,520px);object-fit:cover;object-position:var(--band-pos,50% 40%)}
+.photo-band figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 0 22px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:15px}
+.photo-band figcaption b{display:block;font-family:var(--serif),serif;font-weight:var(--serif-w,500);font-size:clamp(24px,4vw,36px);line-height:1.15}
+.feature{display:grid;gap:30px;align-items:center}
+.feature img{width:100%;max-width:360px;justify-self:center;border-radius:var(--r);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.about-grid{display:grid;gap:36px}
+.about p{color:var(--muted);margin-bottom:16px}
+.about p.big{font-family:var(--serif),serif;font-size:clamp(25px,4.2vw,33px);line-height:1.25;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--brand)}
+.timeline{display:grid;gap:0}
+.timeline div{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.timeline b{display:block;font-weight:600;color:var(--ink)}
+.timeline span{color:var(--muted)}
+.mini{display:flex;gap:16px;align-items:center;margin-top:22px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.mini img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.mini p{margin:0;font-size:14px}
+.visit{background:var(--strip-bg);color:var(--strip-ink)}
+.visit .eyebrow{color:var(--accent-on-dark)}
+.visit h2{color:#fff}
+.visit-grid{display:grid;gap:30px}
+.visit p,.visit li{color:var(--strip-muted)}
+.big-phone{display:block;font-size:clamp(40px,9vw,64px);color:#fff;text-decoration:none;line-height:1.1;margin:6px 0 18px}
+.info{display:grid;gap:18px}
+.info div{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;color:var(--strip-muted)}
+.info small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-on-dark);margin-bottom:4px}
+.info a{color:#fff;text-underline-offset:3px;overflow-wrap:anywhere}
+.visit .btn{background:#fff;color:var(--strip-bg);border-color:#fff}
+.visit .btn:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
+.claim-cta{background:var(--bg);border-top:1px solid var(--line);text-align:center;padding:72px 0}
+.claim-cta h2{font-size:clamp(32px,5.5vw,48px);margin:10px 0 12px}
+.claim-cta p{color:var(--muted);max-width:34em;margin:0 auto 26px}
+footer{padding:30px 0 90px;font-size:13px;color:var(--muted)}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.sticky-call{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;box-shadow:0 12px 30px -10px rgba(0,0,0,.55)}
+@media(min-width:760px){
+ .nav .short{display:none}.nav .long{display:inline}.brand{font-size:22px}.brand small{font-size:10px;letter-spacing:.16em}
+ body{font-size:17px}
+ nav.links{display:flex}
+ .hero{padding:80px 0 96px}
+ .hero-grid{grid-template-columns:1.25fr .75fr;align-items:center;gap:60px}
+ .strip-grid{grid-template-columns:repeat(3,1fr);gap:40px}
+ .stat{border-bottom:0;border-right:1px solid rgba(255,255,255,.14);padding:38px 28px 38px 0}
+ .stat:last-child{border-right:0}
+ .two{grid-template-columns:1fr 1fr}
+ .svc-list{grid-template-columns:1fr 1fr;column-gap:56px}
+ .feature{grid-template-columns:.8fr 1.2fr;gap:60px}
+ .about-grid{grid-template-columns:1.1fr .9fr;gap:70px}
+ .visit-grid{grid-template-columns:1fr 1fr;gap:70px}
+ section{padding:100px 0}
+ .sticky-call{display:none}
+ footer{padding-bottom:34px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none;user-drag:none}
+.expired{display:none;min-height:100vh;place-items:center;text-align:center;padding:40px 20px}
+.expired h1{font-size:clamp(34px,6vw,54px);margin-bottom:14px}
+.expired p{color:var(--muted)}
+html.is-expired body>*{display:none!important}
+html.is-expired body>.expired{display:grid!important}
+html.is-expired body{-webkit-user-select:auto;user-select:auto}
+.eh-tag{position:fixed;left:12px;bottom:12px;z-index:40;font-family:var(--sans),sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:999px;padding:5px 11px;pointer-events:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
+@media(max-width:759px){.eh-tag{left:10px;bottom:76px}}
+.eh-tag.claim-tag{bottom:12px}
+html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
+.eh-tag a{color:var(--brand);text-underline-offset:2px;pointer-events:auto}
+.eh-pop{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(15,15,20,.52);backdrop-filter:blur(3px)}
+.eh-pop.open{display:flex}
+.eh-card{position:relative;width:min(440px,100%);background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:38px 28px 30px;text-align:center;box-shadow:0 30px 70px -20px rgba(0,0,0,.45);color:var(--ink)}
+.eh-card .eyebrow{display:block;margin-bottom:10px}
+.eh-card h2{font-size:clamp(30px,6vw,38px);margin-bottom:12px}
+.eh-card p{color:var(--muted);font-size:15px;margin-bottom:22px}
+.eh-card .btn{width:100%;margin-top:10px}
+.eh-x{position:absolute;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
+.eh-x:hover{background:var(--line);color:var(--ink)}
+.eh-card .eh-secondary,.eh-card .eh-meet{display:inline-block;margin-top:16px;font-size:14px;color:var(--brand);text-underline-offset:3px}
+.eh-dot{color:var(--muted);font-size:14px}
+
+:root{--serif:"Playfair Display";--sans:"Montserrat";--bg:#0F1014;--paper:#17181E;--ink:#F4F0E8;--muted:#A8A196;--brand:#C8A76E;--brand-d:#9E7E47;--accent:#D8BA82;--line:#2A2B33;--strip-bg:#14151A;--strip-ink:#F4F0E8;--strip-muted:#A8A196;--accent-on-dark:#D8BA82;--glow:#1D1E26;--header-bg:rgba(15,16,20,.95);--pr:14px;--r:14px}
+.hero h1{font-size:clamp(36px,6.2vw,62px);line-height:1.08}.nav .btn{white-space:nowrap}.portrait img{object-position:50% 14%}.brand-logo{height:38px}
+/* Meet our clinical team: round headshot row */
+.docs{padding:40px 0 44px;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.docs-head{text-align:center;margin-bottom:26px}
+.docs-head h2{font-size:clamp(28px,4.4vw,40px);margin-top:8px}
+.docs-row{list-style:none;display:grid;grid-template-columns:repeat(var(--dc-m,3),1fr);gap:22px 8px;justify-items:center;padding:0;margin:0}
+.docs-row li{width:100%}
+.doc{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.doc-ring{display:block;width:76px;height:76px;padding:3px;border-radius:50%;background:linear-gradient(145deg,var(--accent),var(--brand-d));box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .2s ease,box-shadow .2s ease}
+.doc-ring img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:var(--dp,50% 18%);border:3px solid var(--paper);background:var(--glow)}
+.doc b{font-weight:600;font-size:13px;line-height:1.3;text-align:center}
+.doc small{display:block;font-size:11px;color:var(--muted);text-align:center;line-height:1.3;margin-top:-6px}
+.doc:hover .doc-ring,.doc:focus-visible .doc-ring{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.doc:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:8px}
+@media(min-width:480px){.doc-ring{width:92px;height:92px}.doc b{font-size:14px}}
+@media(min-width:900px){.docs{padding:52px 0 56px}.docs-row{grid-template-columns:repeat(var(--dc,6),1fr);gap:26px 12px}.doc-ring{width:108px;height:108px;padding:4px}.doc-ring img{border-width:4px}.doc b{font-size:14px}}
+.brand-logo{display:block;height:46px;width:auto}
+.brand.logo-brand small{display:none}
+@media(max-width:520px){.brand-logo{height:38px}}
+
+/* Dark obsidian surgical-editorial overrides */
+body{background:var(--bg);color:var(--ink)}
+header{background:var(--header-bg);border-bottom-color:var(--line)}
+.brand{color:var(--ink)}
+.brand small{color:var(--muted)}
+.links a{color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.btn{background:var(--brand);color:#111216!important;font-weight:600;border-color:var(--brand)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#111216!important}
+.btn.ghost{background:transparent!important;color:var(--ink)!important;border:1px solid rgba(244,240,232,.3)!important}
+.btn.ghost:hover{border-color:var(--accent)!important;color:var(--accent)!important;background:rgba(216,186,130,.08)!important}
+.eyebrow{color:var(--accent)}
+.hero h1 em{color:var(--accent)}
+.portrait{border-color:var(--line);background:var(--paper)}
+.portrait figcaption{background:var(--paper);color:var(--muted);border-top:1px solid var(--line)}
+.card,.box,.price,.member,.svc li,.loc-card{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.strip{background:var(--strip-bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eh-tag{background:rgba(23,24,30,.94)!important;color:var(--ink)!important;border:1px solid var(--line)!important}
+.eh-tag a{color:var(--accent)!important}
+.eh-pop-card{background:#17181E!important;color:#F4F0E8!important;border:1px solid #2C2E38!important}
+.eh-pop-card h3{color:#F4F0E8!important}
+.eh-pop-card p{color:#B8B1A6!important}
+.eh-pop-close{color:#B8B1A6!important}
+.claim-hero{background:var(--bg)}
+.price-num{color:var(--ink)}
+.svc-grid li,.pills li{background:var(--paper);border-color:var(--line);color:var(--ink)}
+footer{background:#0B0C0F;border-top-color:var(--line)}
+
+.team-grid{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}
+.member{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-align:center}
+.member img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
+.member b{display:block;padding:14px 8px 2px;font-weight:600}
+.member small{display:block;padding:0 8px 16px;color:var(--muted);font-size:13px}
+.member.np{display:flex;flex-direction:column;justify-content:center;min-height:180px;background:var(--glow)}
+.member.np b{font-family:var(--serif),serif;font-size:26px;font-weight:500}
+.awards{display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:center;margin-top:8px}
+.awards img{height:120px;width:auto}
+.portrait.land{width:min(520px,92vw)}
+.portrait.land img{aspect-ratio:3/2}
+.hero-logo{display:block;height:54px;width:auto;margin-bottom:18px}
+@media(min-width:760px){.team-grid{grid-template-columns:repeat(var(--tc,5),1fr)}.team-grid.three{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="eh-tag"><span>Preview by Edit Haus</span> · <a href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a></div>
+<div class="eh-pop" id="eh-pop" role="dialog" aria-modal="true" aria-labelledby="eh-title">
+ <div class="eh-card">
+  <button class="eh-x" id="eh-x" type="button" aria-label="Close">&times;</button>
+  <span class="eyebrow">Made for you by Edit Haus</span>
+  <h2 id="eh-title">Like what you see?</h2>
+  <p>This site was made for you, Summit Plastic Surgery &amp; Dermatology.</p>
+  <a class="btn" id="eh-call" href="#">Book a complimentary 15-minute call</a>
+  <a class="eh-secondary" id="eh-claim" href="claim/">Make it yours</a>
+  <span class="eh-dot"> · </span><a class="eh-meet" href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a>
+ </div>
+</div>
+<div class="expired"><div><h1>This preview has expired.</h1><p>Contact Edit Haus to bring it back.</p></div></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand logo-brand" href="#top"><img class="brand-logo" src="img/summit-logo.png" alt="Summit Plastic Surgery &amp; Dermatology"><small>Plastic Surgery, Mohs &amp; Dermatology · Coastal NC</small></a>
+  <nav class="links" aria-label="Main">
+   <a href="#providers">Team</a>
+   <a href="#highlights">Highlights</a>
+   <a href="#services">Procedures</a>
+   <a href="#about">Our Practice</a>
+   <a href="#visit">Locations</a>
+  </nav>
+  <a class="btn" href="tel:+19107945355"><span class="long">Call (910) 794-5355</span><span class="short">Call us</span></a>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Wilmington · Hampstead · Supply, North Carolina</span>
+   <h1>Plastic surgery &amp; dermatology, <em>united under one roof.</em></h1>
+   <p class="lead">Led by double board-certified plastic surgeon Dr. Edward Ricciardelli alongside Mohs surgeon Dr. Roger Sica, board-certified dermatologists, and our clinical PA and NP team serving the Carolinas for over 25 years.</p>
+   <div class="cta">
+    <a class="btn" href="tel:+19107945355">Book a Consultation · (910) 794-5355</a>
+    <a class="btn ghost" href="#providers">Meet our doctors</a>
+   </div>
+   <p class="creds">29+ years surgical leadership · AAAASF-accredited surgical suite · 3 Coastal NC offices</p>
+  </div>
+  <figure class="portrait">
+   <img src="img/dr-ricciardelli.jpg" width="600" height="750" alt="Dr. Edward Ricciardelli, Double Board-Certified Plastic Surgeon at Summit Plastic Surgery &amp; Dermatology">
+   <figcaption>Edward Ricciardelli, MD · Double Board-Certified Plastic Surgeon</figcaption>
+  </figure>
+ </div>
+</div>
+
+
+<section class="docs" id="providers" aria-labelledby="providers-title" style="--dc:5;--dc-m:2">
+ <div class="wrap">
+  <div class="docs-head">
+   <span class="eyebrow">Wilmington · Hampstead · Supply, NC</span>
+   <h2 id="providers-title">Meet our doctors &amp; clinical team</h2>
+  </div>
+  <ul class="docs-row">
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-ricciardelli.jpg" width="320" height="320" alt="Edward Ricciardelli, MD"></span><b>Dr. Edward Ricciardelli</b><small>Plastic Surgeon</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-sica.jpg" width="320" height="320" alt="Roger Sica, MD"></span><b>Dr. Roger Sica</b><small>Mohs Surgeon</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-shedlofsky.jpg" width="320" height="320" alt="Lydia Shedlofsky, DO"></span><b>Dr. Lydia Shedlofsky</b><small>Dermatologist</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-jimenez.jpg" width="320" height="320" alt="Amber Jimenez, MD"></span><b>Dr. Amber Jimenez</b><small>Dermatologist</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-lana.jpg" width="320" height="320" alt="Lana Haynes, PA-C"></span><b>Lana Haynes, PA-C</b><small>Physician Assistant</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-kaitlin.jpg" width="320" height="320" alt="Kaitlin Wilson, PA-C"></span><b>Kaitlin Wilson, PA-C</b><small>Physician Assistant</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-susan.jpg" width="320" height="320" alt="Susan Sobel, NP"></span><b>Susan Sobel, NP</b><small>Nurse Practitioner</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-hilary.jpg" width="320" height="320" alt="Hilary Thompson, PA-C"></span><b>Hilary Thompson, PA-C</b><small>Physician Assistant</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-sara.jpg" width="320" height="320" alt="Sara Varzari, FNP-C"></span><b>Sara Varzari, FNP-C</b><small>Nurse Practitioner</small></a></li>
+   <li><a class="doc" href="https://summitcares4u.com/about-us/" target="_blank" rel="noopener"><span class="doc-ring"><img src="img/doctors/sum-samantha.jpg" width="320" height="320" alt="Samantha Byrd, PA-C"></span><b>Samantha Byrd, PA-C</b><small>Physician Assistant</small></a></li>
+  </ul>
+ </div>
+</section>
+<div class="strip" id="highlights">
+ <div class="wrap strip-grid">
+  <div class="stat"><b>25+ years</b><span>The only practice in the region offering plastic surgery, Mohs skin cancer surgery, and dermatology together.</span></div>
+  <div class="stat"><b>AAAASF suite</b><span>Accredited on-site surgical center in Wilmington led by double board-certified surgeon Dr. Edward Ricciardelli.</span></div>
+  <div class="stat"><b>3 NC offices</b><span>Convenient locations in Wilmington, Hampstead, and Supply serving North and South Carolina.</span></div>
+ </div>
+</div>
+
+<section id="pillars">
+ <div class="wrap">
+  <div class="sec-head">
+   <span class="eyebrow">Comprehensive care</span>
+   <h2>Surgical precision paired with medical and cosmetic dermatology.</h2>
+   <p>From aesthetic facial and body plastic surgery to Mohs skin cancer reconstruction and preventive dermatology, every patient receives coordinated specialist care.</p>
+  </div>
+  <div class="two">
+   <div class="card"><h3>Aesthetic &amp; Reconstructive Plastic Surgery</h3><p>Performed by Dr. Edward Ricciardelli, double board-certified in facial/head &amp; neck surgery and plastic surgery, and Assistant Professor at UVA.</p><ul><li>Facelift, Mini Facelift &amp; Eyelid Surgery</li><li>Rhinoplasty &amp; Facial Implants</li><li>Breast Lift, Augmentation &amp; Implant Removal</li><li>Tummy Tuck, Liposuction &amp; Arm Lift</li></ul></div>
+   <div class="card"><h3>Cosmetic Dermatology &amp; Mohs Surgery</h3><p>Comprehensive skin health, early melanoma detection, Mohs micrographic surgery with Dr. Roger Sica, and non-surgical aesthetic treatments.</p><ul><li>Mohs Skin Cancer Surgery &amp; Reconstruction</li><li>Annual Full-Body Skin Exams &amp; Medical Derm</li><li>BOTOX, Dermal Fillers &amp; Non-Surgical Browlift</li><li>Chemical Peels &amp; Medical-Grade Skincare</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="sec-head">
+   <span class="eyebrow">Procedures &amp; Dermatology</span>
+   <h2>Full-spectrum aesthetic and skin care.</h2>
+   <p>Explore surgical procedures, Mohs reconstruction, and cosmetic dermatology across Wilmington, Hampstead, and Supply.</p>
+  </div>
+  <ul class="svc-list">
+   <li><i>01</i>Facelift &amp; Mini Facelift</li>
+   <li><i>02</i>Rhinoplasty &amp; Eyelid Surgery</li>
+   <li><i>03</i>Breast Lift &amp; Augmentation</li>
+   <li><i>04</i>Tummy Tuck &amp; Liposuction</li>
+   <li><i>05</i>Mohs Surgery &amp; Reconstruction</li>
+   <li><i>06</i>Medical &amp; Surgical Dermatology</li>
+   <li><i>07</i>BOTOX &amp; Dermal Fillers</li>
+   <li><i>08</i>Non-Surgical Browlift &amp; Rhinoplasty</li>
+   <li><i>09</i>Chemical Peels &amp; Hand Rejuvenation</li>
+   <li><i>10</i>Clinical Skincare Programs</li>
+  </ul>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div>
+   <span class="eyebrow">About Summit</span>
+   <h2 style="font-size:clamp(34px,6vw,52px);margin:10px 0 18px">Top-quality, compassionate care across the Carolinas.</h2>
+   <p class="big">Voted Best Cosmetic and Plastic Surgery Center in Wilmington, Summit brings four physicians and seven clinical PAs and NPs together for seamless care.</p>
+   <p>Dr. Edward Ricciardelli brings over 29 years of plastic surgery experience and dual board certification, partnering with Mohs surgeon Dr. Roger Sica and dermatologists Dr. Lydia Shedlofsky and Dr. Amber Jimenez.</p>
+   <p>Whether you are exploring cosmetic plastic surgery, skin cancer care, or subtle non-surgical rejuvenation, our accredited surgical suite and three coastal offices are built around your comfort.</p>
+   <div class="chips"><span>Double board-certified plastic surgeon</span><span>Mohs surgery &amp; reconstruction on-site</span><span>AAAASF-accredited surgical facility</span><span>3 convenient coastal NC offices</span></div>
+  </div>
+  <div class="timeline">
+   <div><b>Physician leadership</b></div>
+   <div><b>Edward Ricciardelli, MD</b><span>Double Board-Certified Plastic Surgeon</span></div>
+   <div><b>Roger Sica, MD</b><span>Mohs Micrographic Surgeon</span></div>
+   <div><b>Lydia Shedlofsky, DO</b><span>Board-Certified Dermatologist</span></div>
+   <div><b>Amber Jimenez, MD</b><span>Board-Certified Dermatologist</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap visit-grid">
+  <div>
+   <span class="eyebrow">Visit</span>
+   <h2 style="font-size:clamp(34px,6vw,52px);margin:10px 0 14px">Schedule your Summit consultation.</h2>
+   <p>Call our team to book at our Wilmington, Hampstead, or Supply office.</p>
+   <a class="big-phone" href="tel:+19107945355">(910) 794-5355</a>
+   <a class="btn" href="tel:+19107945355">Book a Consultation</a>
+  </div>
+  <div class="info">
+   <div><small>Wilmington Main Office</small>1717 Shipyard Blvd, Suite 100<br>Wilmington, NC 28403 · (910) 794-5355</div>
+   <div><small>Hampstead Office</small>14057 Highway 17, Suite 130<br>Hampstead, NC 28443 · (910) 794-5355</div>
+   <div><small>Supply Office</small>58 Physicians Drive, Suite 103<br>Supply, NC 28462 · (910) 755-5015</div>
+  </div>
+ </div>
+</section>
+
+<section class="claim-cta">
+ <div class="wrap">
+  <span class="eyebrow">Like what you see?</span>
+  <h2>Make this site yours.</h2>
+  <p>This is a preview of your new homepage. If you love it, you can claim the full site right here.</p>
+  <a class="btn" href="claim/">Make this site yours</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="row"><span>© Summit Plastic Surgery &amp; Dermatology</span><span class="note">Preview concept by Edit Haus</span></div>
+ </div>
+</footer>
+<a class="btn sticky-call" href="tel:+19107945355">Book a Consultation · (910) 794-5355</a>
+
+<script>
+// ===== BOOKING LINK FOR "Book a complimentary 15-minute call": swap the mailto for a Calendly link later =====
+const BOOKING_URL = "mailto:edithausagency@gmail.com?subject=Book%20a%20call%20about%20my%20new%20website&body=Hi%20Caty%20and%20Hannah%2C%20I%27d%20love%20to%20chat.%20Good%20times%20for%20me%20are%3A%20";
+// ==========================================================================================================
+(function(){
+  var EXPIRES_AT = new Date("2027-01-01T00:00:00-05:00"); // end of Dec 31, 2026, North Carolina (Eastern) time
+  if (new Date() >= EXPIRES_AT) { document.documentElement.classList.add("is-expired"); return; }
+  document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+  document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+  document.addEventListener("copy", function(e){ e.preventDefault(); });
+  var track = !/^(localhost|127\.)/.test(location.hostname);
+  function count(key){ if(!track) return; try { fetch("https://abacus.jasoncameron.dev/hit/edithaus-summit/" + key, {mode:"cors", keepalive:true}).catch(function(){}); } catch(e){} }
+  count("home");
+
+  var pop = document.getElementById("eh-pop");
+  document.getElementById("eh-call").href = BOOKING_URL;
+  var shown = false;
+  try { shown = sessionStorage.getItem("eh-pop-shown") === "1"; } catch(e){}
+  function openPop(){
+    if (shown) return;
+    shown = true;
+    try { sessionStorage.setItem("eh-pop-shown", "1"); } catch(e){}
+    pop.classList.add("open");
+  }
+  function closePop(){ pop.classList.remove("open"); }
+  document.getElementById("eh-x").addEventListener("click", closePop);
+  pop.addEventListener("click", function(e){ if (e.target === pop) closePop(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closePop(); });
+  document.getElementById("eh-claim").addEventListener("click", function(){ count("popup-claim"); });
+
+  setTimeout(openPop, 20000);
+  function onScroll(){
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    if (max > 0 && (window.scrollY / max) >= 0.5) { openPop(); window.removeEventListener("scroll", onScroll); }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+
+  // Any click on a site link or button opens the pop-up instead (except inside the pop-up).
+  document.addEventListener("click", function(e){
+    var t = e.target.closest && e.target.closest("a, button");
+    if (!t || pop.contains(t) || t.closest(".eh-tag")) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (shown && !pop.classList.contains("open")) { pop.classList.add("open"); } else { openPop(); }
+  }, true);
+})();
+</script>
